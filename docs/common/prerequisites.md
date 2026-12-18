@@ -55,7 +55,7 @@ A typical AMD Instinct GPU-based server should have:
 The recommended minimum system memory for AMD Instinct products is as follows:
 
 | Product | Minimum System Memory without Virtualization or a Single Virtual Machine (TB) | Minimum System Memory with Multiple Virtual Machines (TB) |
-|---|---|---|
+| --- | --- | --- |
 | MI300X | 2.0 | 3.0 |
 | MI308X | 2.0 | 3.0 |
 | MI325X | 2.5 | 6.0 |

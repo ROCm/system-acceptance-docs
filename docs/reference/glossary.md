@@ -3,7 +3,7 @@
 The following table contains terms and definitions used throughout this documentation.
 
 | Term | Description |
-|------|-------------|
+| ------ | ------------- |
 | AMI | American Megatrends Inc. (BIOS provider) |
 | BIOS | Basic Input/Output System |
 | CUs | Compute Units |

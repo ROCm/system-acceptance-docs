@@ -97,7 +97,7 @@ The expected output should be null or show no critical errors related to `amdgpu
 Verify sufficient system memory is available using `free -h` or `cat /proc/meminfo`. The recommended minimum system memory for AMD Instinct products is as follows:
 
 | Product | Minimum System Memory (TB) |
-|---|---|
+| --- | --- |
 | MI300X | 2.0 |
 | MI308X | 2.0 |
 | MI325X | 2.5 |

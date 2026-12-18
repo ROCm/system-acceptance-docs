@@ -556,7 +556,7 @@ After completing the functional RVS validation (presence, health, memory, PCIe, 
 ### Summary of Required Benchmarks
 
 | Area | Tool / Test | Command (example) | Pass / Fail Threshold (per guide) |
-|------|-------------|-------------------|-----------------------------------|
+| ------ | ------------- | ------------------- | ----------------------------------- |
 | GPU ↔ GPU & GPU ↔ CPU copies | TransferBench a2a | `TransferBench a2a` | Avg bandwidth ≥ 32.9 GB/s |
 | GPU ↔ GPU (p2p) | TransferBench p2p | `TransferBench p2p` | Uni ≥ 33.9 GB/s; Bi ≥ 43.9 GB/s |
 | Mixed copy patterns | TransferBench example.cfg Test 1–6 | `TransferBench examples/example.cfg` | T1 47.1, T2 48.4, T3 (0→1) 31.9, T3 (1→0) 38.9, T4 1264, T6 48.6 GB/s (T5 N/A) |

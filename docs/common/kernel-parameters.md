@@ -51,7 +51,7 @@ cat /proc/cmdline
 ### Required Kernel Parameters
 
 | Parameter | Comments |
-|---|---|
+| --- | --- |
 | `pci=realloc=off` | Disables automatic reallocation of PCI resources, enabling Linux to clearly detect all GPUs in Instinct™-based systems. This setting is useful when Single Root I/O Virtualization (SR-IOV) Base Address Registers (BARs) have not been allocated by the BIOS, helping to avoid potential hardware configuration issues. |
 | `pci=bfsort` | Forces the kernel to enumerate all devices on a bus in a breadth-first manner before proceeding to the next bus. This ensures predictable device ordering, important for devices with persistent naming schemes such as network interfaces, and results in improved performance. Using this parameter prevents accessing an unintended GPU over the network. |
 | `iommu=pt` | Enables IOMMU pass-through mode, which allows the adapter to bypass DMA translation to memory, thereby improving performance. IOMMU is a system-specific IO mapping useful for DMA mapping and isolation, particularly in virtualization and device assignments to virtual machines. It is recommended to enable IOMMU support. |
@@ -72,7 +72,7 @@ For deployment, adding a sysctl task to load the amdgpu driver immediately after
 Depending on your specific environment and workload requirements, additional kernel command line parameters can further enhance performance and system responsiveness. The table below lists optional GRUB settings to consider for AMD Instinct implementations. Evaluate and apply those that best fit your deployment scenario.
 
 | Parameter | Comments |
-|---|---|
+| --- | --- |
 | `nokaslr` | Disables KASLR (Kernel Address Space Layout Randomization) to reduce boot time and increase cache locality. |
 | `norandmaps` | Disables random memory allocation, which increases performance, but can reduce system security. Not recommended for systems with multiple users without virtualization safety restrictions. |
 | `mitigations=off` | Disables many security features, resulting in an increase in performance in some scenarios. |

@@ -26,10 +26,10 @@ BIOS settings in the following table are universally required for the AMD Instin
 | --- | --- | --- | --- |
 | Advanced / PCI subsystem settings | Above 4G decoding | Enabled | GPU large BAR support. |
 | AMD CBS / DF common options / memory addressing | NUMA nodes per socket | NPS1 | A value of NPS1 is suggested for the general use case, but some workloads may have performance improvements with values greater than 1. **A value of 0 (NPS0) is not allowed.** |
-| AMD CBS / DF common options / memory addressing | Memory interleaving | Enabled |  |
-| AMD CBS / NBIO common options | PCIe ten bit tag support | Enabled |  |
-| AMD CBS / NBIO common options | PCIE ARI Enumeration | Enabled |  |
-| AMD CBS / NBIO common options | PCIE ARI Support | Enabled |  |
+| AMD CBS / DF common options / memory addressing | Memory interleaving | Enabled | |
+| AMD CBS / NBIO common options | PCIe ten bit tag support | Enabled | |
+| AMD CBS / NBIO common options | PCIE ARI Enumeration | Enabled | |
+| AMD CBS / NBIO common options | PCIE ARI Support | Enabled | |
 
 ### BIOS Settings for Virtualization
 
@@ -40,8 +40,8 @@ BIOS settings related to virtualization are required when virtualization feature
 | Advanced / PCI subsystem settings | SR-IOV support | Enabled | Enable single root I/O virtualization. |
 | Advanced / PCI subsystem settings | Resizable BAR Support | Enabled | Enabling Resizable BAR Support in the BIOS allows the CPU to access the entire GPU memory space, which is essential for efficiently handling multiple virtual functions. As a result, systems using virtualization or multiple GPU-based virtual functions can share resources more effectively, leading to better performance and responsiveness. Option may not be visible on all system BIOSes. |
 | Advanced / CPU Configuration | SVM Mode | Enabled | Secure Virtual Machine feature of AMD processors. For Intel and ARM based CPUs please use the equivalent option. |
-| AMD CBS / NBIO common options | IOMMU | Enabled |  |
-| AMD CBS / NBIO common options | ACS | Enabled |  |
+| AMD CBS / NBIO common options | IOMMU | Enabled | |
+| AMD CBS / NBIO common options | ACS | Enabled | |
 
 ### BIOS Settings Without Virtualization
 
@@ -53,7 +53,7 @@ If virtualization is not required, the following settings may improve performanc
 | Advanced / PCI subsystem settings | Resizable BAR Support | N/A | If virtualization is not used, please defer to the system manufacturer for suggested setting. |
 | Advanced / CPU Configuration | SVM Mode | N/A | Secure Virtual Machine feature of AMD processors. For Intel and ARM based CPUs please use the equivalent option. If virtualization is not used, please defer to the system manufacturer for suggested setting. |
 | AMD CBS / NBIO common options | IOMMU | See comment | This setting is workload-dependent. In some scenarios, performance may improve when it is disabled. However, for general use, **it is recommended to keep the feature enabled**, as certain applications require it. |
-| AMD CBS / NBIO common options | ACS | Disabled |  |
+| AMD CBS / NBIO common options | ACS | Disabled | |
 
 ### BIOS Settings for Optimal Performance
 
@@ -68,15 +68,15 @@ BIOS settings in the following table are the recommended settings for improved p
 | AMD CBS / GPU common options | CCD/Core/Thread enablement | Accept | May be necessary to enable the SMT control menu. |
 | AMD CBS / GPU common options / performance | SMT control | Disable | If the primary application is not compute-bound or if your workload benefits from hyperthreading, then set this to Auto. |
 | AMD CBS / DF common options / link | 4-link xGMI max speed | 32 Gbps | Auto results in the speed being set to the lower of the max speed the motherboard is designed to support and the max speed of the CPU in use. |
-| AMD CBS / NBIO common options | ASPM | Disable |  |
-| AMD CBS / NBIO common options / SMU common options | Determinism control | Manual |  |
-| AMD CBS / NBIO common options / SMU common options | Determinism slider | Power |  |
+| AMD CBS / NBIO common options | ASPM | Disable | |
+| AMD CBS / NBIO common options / SMU common options | Determinism control | Manual | |
+| AMD CBS / NBIO common options / SMU common options | Determinism slider | Power | |
 | AMD CBS / NBIO common options / SMU common options | cTDP control | Manual | Set cTDP to the maximum supported by the installed CPU. |
 | AMD CBS / NBIO common options / SMU common options | cTDP | Varies by CPU, see comment | Value in watts. Set this to the maximum TDP value supported by the CPU. |
 | AMD CBS / NBIO common options / SMU common options | Package power limit control | Manual | Set package power limit to the maximum supported by the installed CPU. |
 | AMD CBS / NBIO common options / SMU common options | Package power limit | Varies by CPU, see comment | Value in watts. Set this to the maximum TDP value supported by the CPU. |
 | AMD CBS / NBIO common options / SMU common options | xGMI link width control | Manual | Set package power limit to the maximum supported by the installed CPU. |
-| AMD CBS / NBIO common options / SMU common options | xGMI force width control | Force |  |
+| AMD CBS / NBIO common options / SMU common options | xGMI force width control | Force | |
 | AMD CBS / NBIO common options / SMU common options | xGMI force link width | 2 | 0: Force xGMI link width to x2  1: Force xGMI link width to x8  2: Force xGMI link width to x16 |
 | AMD CBS / NBIO common options / SMU common options | xGMI max speed | 32Gbps | Auto results in the speed being set to the lower of the max speed the motherboard is designed to support and the max speed of the CPU in use. |
 | AMD CBS / NBIO common options / SMU common options | GMI Folding | Disabled | Disabling Global Memory Interconnect Folding ensures that all GMI communication links between GPUs remain active instead of being down-clocked or powered down to save energy. With all lanes enabled, the GPUs retain full interconnect bandwidth, which can improve multi-GPU communication performance, especially for workloads that are sensitive to inter-GPU bandwidth or latency. |
