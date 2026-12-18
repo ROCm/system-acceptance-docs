@@ -49,7 +49,7 @@ Follow the instructions in the [GPU-enabled MPI Guide](https://rocm.docs.amd.com
 RCCL can be installed from source using the following commands. Use the appropriate version tag for your ROCm version:
 
 | ROCm Version | RCCL Tag |
-|--------------|----------|
+| -------------- | ---------- |
 | ROCm 7.0.2 | `tags/rocm-7.0.2` |
 | ROCm 7.0.1 | `tags/rocm-7.0.1` |
 | ROCm 6.3.x/6.4.x | `drop/2025-06-J13A-1` |
