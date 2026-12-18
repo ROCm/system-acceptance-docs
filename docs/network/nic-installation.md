@@ -8,7 +8,7 @@ An overview of the driver and software installation steps for the AMD Pensandoâ„
 
 * [AMD AI NIC Pollara 400 Adapter Operations and Troubleshooting User Guide (UG1801)](https://docs.amd.com/r/en-US/ug1801-ai-nic-pollara-400-ops-guide/)
 
-The firmware and software bundles are available on the AMD Pensando Customer Portal at [pensandosupport.amd.com](https://pensandosupport.amd.com/). Additional information and documentation can be obtained by registering on the Pollara registration page at [account.amd.com/en/forms/registration/tip/tip-pollara-pulsar.html](https://account.amd.com/en/forms/registration/tip/tip-pollara-pulsar.html).
+The firmware and software bundles are available on the AMD Pollara member page at [account.amd.com/en/member/pollara.html](https://account.amd.com/en/member/pollara.html). Additional information and documentation can be obtained by registering on the Pollara registration page at [account.amd.com/en/forms/registration/tip/tip-pollara-pulsar.html](https://account.amd.com/en/forms/registration/tip/tip-pollara-pulsar.html).
 
 ### Prerequisites
 
